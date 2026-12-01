@@ -22,3 +22,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — TuesDay (1 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I create my first database in postgres using docker. And I do the dsa drill using sliding window.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- Volumes + your IMS backend running offline
+
+### Stuck on / need to revisit
+
+- Nothing
