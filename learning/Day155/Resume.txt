@@ -1,36 +1,38 @@
+Action verb (past tense) + what you built + how (tech) + why or for whom
+
 Anshuman Dehury
 8917697321
 anshumandehury@gmail.com
 Angul, Odisha
 https://github.com/Anshuman56/
 https://www.linkedin.com/in/anshuman-dehury-aba40a267/
-https://krushi-connect-psi.vercel.app/: This the project connect farmer to bulk buyers.
+https://krushi-connect-psi.vercel.app/: This the project connect farmers to bulk buyers.
 
-Summary: I am a Full-stack developer (React, Next.js, Node, MongoDB). Built KrushiConnect, for Odisha farmers, based on real user research in villages near Angul.
+Summary: I am a Full-stack developer using (React, Next.js, Node, MongoDB). Built KrushiConnect, for Odisha farmers, based on real user research in villages near Angul.
 
 Projects: 
 KrushiConnect:
 https://krushi-connect-psi.vercel.app/
 https://github.com/Anshuman56/krushi-connect
 Tach Stack: TypeScript, NextJs, Mongodb.
-- Build a market place useing Nextjs and MongoDB where farmer can sell there goods to bulk buyer, So buyer can't need to go haat for there bulk buying.
-- Interviewed about 15 farmer and see most of them don't have a smart phone. So they can list there product from there kids.
+- Build a market place using Nextjs and MongoDB where farmer can sell their goods to bulk buyers, So buyer can't need to go haat for their bulk buying.
+- Interviewed about 4 or 5 farmer and see most of them don't have a smart phone. So their kids can list their product.
 - Implemented URL-based filtering with GET forms that works without JavaScript on slow phone.
-- Implemented Server-side Validation of the form data using server Action so it will don't need a server validation.
+- Implemented Server-side Validation because if any one know about DevTool that open the HTML and edit the require attribute and it will pass the data with incorrect. So if we give the server-side validation it will checks the data in server. So people can give the correct data.
 
 weather-explorer:
 https://weather-explorer-psi-two.vercel.app/
 https://github.com/Anshuman56/weather-explorer
 Tach Stack: TypeScript, NextJs and Weather API.
-- Build a weather app using NextJs and Weather API where people can see the weather of there city.
+- Build a weather app using NextJs and Weather API where people can see the weather of their city.
 - Implemented NextJs so the weather data is on the HTML. Not like react the data not in the HTML.
 
 github-explorer-nextjs:
 https://github-explorer-nextjs.vercel.app/
 https://github.com/Anshuman56/github-explorer-nextjs
 Tach Stack: TypeScript, NextJs and GitHub API.
-- Build a GitHub explorer using NextJs and GitHub API where you can see there users repo and thire description, name. 
-- Implemented NextJs so the weather data is on the HTML. Not like react the data not in the HTML.
+- Build a GitHub explorer using NextJs and GitHub API where you can see their users repo and their description, name. 
+- Implemented NextJs so the github data is on the HTML. Not like react the data not in the HTML.
 Skills:
 Languages: TypeScript, JavaScript. Frontend: React, Next.js, Tailwind. Backend: Node.js, Express, MongoDB. Tools: Git, Vercel
 
