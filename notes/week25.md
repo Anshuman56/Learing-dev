@@ -47,3 +47,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — WednesDay (2 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I did the docker drill and mongodb drill and dsa drill of buying on less and selling on high profit.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- Volumes + your IMS backend running offline
+
+### Stuck on / need to revisit
+
+- Nothing
