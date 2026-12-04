@@ -97,3 +97,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — FriDay (4 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I think there is no same thing in sql and mongodb. Because I don't know both of them clearly. I did sql drills today and read 4 lesion in sqlBolt and do the docker drill.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- Applications, re-solves, resume v5, LinkedIn
+
+### Stuck on / need to revisit
+
+- Nothing
