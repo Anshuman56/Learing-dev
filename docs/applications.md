@@ -1,5 +1,5 @@
-| Date       | company                         | Role                          | Status     |
-| ---------- | ------------------------------- | ----------------------------- | ---------- |
+| Date       | company                         | Role                          | Status     | Pay mentioned? |
+| ---------- | ------------------------------- | ----------------------------- | ---------- | -------------- |
 | 19-11-2026 | Kudzu Infotech                  | Frontend Developer (React JS) | Send Email |
 | 19-11-2026 | Simbian AI                      | Frontend Engineer             | Send Email |
 | 19-11-2026 | Websmiths                       | Frontend Engineer             | Send Email |
@@ -19,3 +19,8 @@
 | 25-11-2026 | Agilemorph Solutions            | Full Stack Engineer           | wellfound  |
 | 25-11-2026 | Indbharat First Private Limited | Full Stack Engineer           | Send Email |
 | 25-11-2026 | Ajatus                          | Full Stack Engineer           | Send Email |
+| 5-12-2026  | CipherSchools                   | MERN Stack Development Mentor | wellFound  | No             |
+| 5-12-2026  | Steinn Labs                     | React Frontend Developer      | wellFound  | Yes            |
+| 5-12-2026  | phoenixinfosolution             | React Frontend Developer      | send Email | No             |
+| 5-12-2026  | Ambrosia Botanicals             | Fullstack Developer           | instahyre  | No             |
+| 5-12-2026  | Zevo360 Technologies            | Junior Full Stack Developer   | instahyre  | No             |
