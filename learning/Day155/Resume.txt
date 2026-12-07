@@ -14,8 +14,8 @@ Projects:
 KrushiConnect:
 https://krushi-connect-psi.vercel.app/
 https://github.com/Anshuman56/krushi-connect
-Tach Stack: TypeScript, NextJs, Mongodb.
-- Build a market place using Nextjs and MongoDB where farmer can sell their goods to bulk buyers, So buyer can't need to go haat for their bulk buying.
+Tech Stack: TypeScript, Next.js, MongoDB.
+- Built a market place using Next.js and MongoDB where farmer can sell their goods to bulk buyers, So buyer can't need to go haat for their bulk buying.
 - Interviewed about 4 or 5 farmer and see most of them don't have a smart phone. So their kids can list their product.
 - Implemented URL-based filtering with GET forms that works without JavaScript on slow phone.
 - Implemented Server-side Validation because if any one know about DevTool that open the HTML and edit the require attribute and it will pass the data with incorrect. So if we give the server-side validation it will checks the data in server. So people can give the correct data.
@@ -23,16 +23,16 @@ Tach Stack: TypeScript, NextJs, Mongodb.
 weather-explorer:
 https://weather-explorer-psi-two.vercel.app/
 https://github.com/Anshuman56/weather-explorer
-Tach Stack: TypeScript, NextJs and Weather API.
-- Build a weather app using NextJs and Weather API where people can see the weather of their city.
-- Implemented NextJs so the weather data is on the HTML. Not like react the data not in the HTML.
+Tech Stack: TypeScript, Next.js and Weather API.
+- Built a weather app using Next.js and Weather API where people can see the weather of their city.
+- Implemented Next.js so the weather data is on the HTML. Not like react the data not in the HTML.
 
-github-explorer-nextjs:
-https://github-explorer-nextjs.vercel.app/
-https://github.com/Anshuman56/github-explorer-nextjs
-Tach Stack: TypeScript, NextJs and GitHub API.
-- Build a GitHub explorer using NextJs and GitHub API where you can see their users repo and their description, name. 
-- Implemented NextJs so the github data is on the HTML. Not like react the data not in the HTML.
+github-explorer-Next.js:
+https://github-explorer-Next.js.vercel.app/
+https://github.com/Anshuman56/github-explorer-Next.js
+Tech Stack: TypeScript, Next.js and GitHub API.
+- Built a GitHub explorer using Next.js and GitHub API where you can see their users repo and their description, name. 
+- Implemented Next.js so the github data is on the HTML. Not like react the data not in the HTML.
 Skills:
 Languages: TypeScript, JavaScript. Frontend: React, Next.js, Tailwind. Backend: Node.js, Express, MongoDB. Tools: Git, Vercel
 
