@@ -47,3 +47,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — wednesDay (9 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I do the dsa drill and AI solve there problem in my code. I write the submissionController table and dashboardController table.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- Evaluate RPN + React Context
+
+### Stuck on / need to revisit
+
+- Nothing
