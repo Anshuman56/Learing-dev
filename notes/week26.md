@@ -72,3 +72,53 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — thursDay (10 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I did not do the dsa and did not understand the react context.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- The final IMS test + your first feature, no AI
+
+### Stuck on / need to revisit
+
+- Nothing
+
+## Day — FriDay (11 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- What I already built myself: I build the crud operation and login with hashing the password and send the token or verify the password. What's new in the IMS: Role base login. And checking that a task belong to you. Add additional record to using populate. And dashboard counts.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- The final IMS test + your first feature, no AI
+
+### Stuck on / need to revisit
+
+- Nothing
