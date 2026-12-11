@@ -107,6 +107,8 @@ Energy (1–10): 5
 
 - What I already built myself: I build the crud operation and login with hashing the password and send the token or verify the password. What's new in the IMS: Role base login. And checking that a task belong to you. Add additional record to using populate. And dashboard counts.
 
+- I do the context drill and know how to do that.
+
 ### What confused me
 
 - nothing.
@@ -117,7 +119,7 @@ Energy (1–10): 5
 
 ### Tomorrow's first task
 
-- The final IMS test + your first feature, no AI
+- Applications, resume, SQL, re-solves
 
 ### Stuck on / need to revisit
 
