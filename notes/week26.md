@@ -124,3 +124,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — SaturDay (12 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I apply for 5 jobs. Post my 6 linkedin post. Read the sql inner join. Remembering the 7 docker commands.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- rest
+
+### Stuck on / need to revisit
+
+- Nothing
