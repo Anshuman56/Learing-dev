@@ -1,5 +1,5 @@
-| Date       | company                         | Role                          | Status     | Pay mentioned? |
-| ---------- | ------------------------------- | ----------------------------- | ---------- | -------------- |
+| Date       | company                         | Role                          | Status     | Pay mentioned? | Posted (days ago) | Messaged someone |
+| ---------- | ------------------------------- | ----------------------------- | ---------- | -------------- | ----------------- | ---------------- |
 | 19-11-2026 | Kudzu Infotech                  | Frontend Developer (React JS) | Send Email |
 | 19-11-2026 | Simbian AI                      | Frontend Engineer             | Send Email |
 | 19-11-2026 | Websmiths                       | Frontend Engineer             | Send Email |
@@ -24,3 +24,8 @@
 | 5-12-2026  | phoenixinfosolution             | React Frontend Developer      | send Email | No             |
 | 5-12-2026  | Ambrosia Botanicals             | Fullstack Developer           | instahyre  | No             |
 | 5-12-2026  | Zevo360 Technologies            | Junior Full Stack Developer   | instahyre  | No             |
+| 12-12-2026 | Oasys Tech Solutions Pvt. Ltd.  | PHP Developer                 | send Email | No             | 1 year            | no               |
+| 12-12-2026 | 3rd-Eye.Tv                      | Full Stack Developer          | send Email | No             | 1 day             | no               |
+| 12-12-2026 | Hookway                         | Full Stack Developer intern   | wellfound  | No             | 2 day             | no               |
+| 12-12-2026 | nibodhah                        | React Frontend Developer      | send Email | No             | 3 day             | no               |
+| 12-12-2026 | Ushabati Service                | Full Stack Developer          | send Email | No             | 1week             | no               |

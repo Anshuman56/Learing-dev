@@ -14,3 +14,7 @@ Attach the resume.
 Track it in a new docs/applications.md file with 4 columns: date, company, role, status.
 
 Rule: if the first 5 all feel wrong, apply to those 5 anyway. You’re practising the motion, not landing a job tonight.
+
+Hi Anuran R., I just applied for the Full Stack AI Engineer Intern role at Alchemyst AI. I built KrushiConnect for Odisha farmers, which lets them sell their products to an online bulk buyer. Would you be open to a quick look at my application?
+
+Hi [first name], I just applied for the [exact job title] role at [company]. I built [one line about KrushiConnect]. Would you be open to a quick look at my application?

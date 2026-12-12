@@ -65,7 +65,7 @@ function calPoints(operations: string[]): number {
       arr.push(+operations[i]);
       sum += +operations[i];
     } else if (operations[i] === "C") {
-      let sub = arr.pop();
+      let sub = arr.pop()!;
       sum -= sub;
     } else if (operations[i] === "D") {
       let prevNum: number = arr[arr.length - 1];
