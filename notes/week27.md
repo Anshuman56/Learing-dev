@@ -1,0 +1,24 @@
+## Day — SaturDay (14 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I write the img-api server.js and .env. And I do the sql drill for limit and offset
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- : the User model + the first admin
+
+### Stuck on / need to revisit
+
+- Nothing

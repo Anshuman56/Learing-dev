@@ -28,8 +28,8 @@ Tech Stack: TypeScript, Next.js and Weather API.
 - Added Next.js so the weather data is on the HTML. Not like react the data not in the HTML.
 
 github-explorer-Next.js:
-https://github-explorer-Next.js.vercel.app/
-https://github.com/Anshuman56/github-explorer-Next.js
+https://github-explorer-nextjs.vercel.app/
+https://github.com/Anshuman56/github-explorer-nextjs
 Tech Stack: TypeScript, Next.js and GitHub API.
 - Built a GitHub explorer using Next.js and GitHub API where you can see their users repo and their description, name. 
 - Added Next.js so the github data is on the HTML. Not like react the data not in the HTML.
