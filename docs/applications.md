@@ -29,3 +29,8 @@
 | 12-12-2026 | Hookway                         | Full Stack Developer intern   | wellfound  | No             | 2 day             | no               |
 | 12-12-2026 | nibodhah                        | React Frontend Developer      | send Email | No             | 3 day             | no               |
 | 12-12-2026 | Ushabati Service                | Full Stack Developer          | send Email | No             | 1week             | no               |
+| 14-12-2026 | Stargram Mediaverse Pvt. Ltd    | Full Stack Developer          | send Email | No             | cold reach        | no               |
+| 14-12-2026 | CalKart AI                      | Full Stack Developer          | send Email | No             | cold reach        | no               |
+| 14-12-2026 | CANN Tech                       | Full Stack Developer          | send Email | No             | cold reach        | no               |
+| 14-12-2026 | Oracus Enterprises Pvt. Ltd.    | Full Stack Developer          | send Email | No             | cold reach        | no               |
+| 14-12-2026 | Prahari Automation Pvt. Ltd     | Full Stack Developer          | send Email | No             | cold reach        | no               |

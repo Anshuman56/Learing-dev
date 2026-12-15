@@ -22,3 +22,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — SaturDay (14 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I do the Dsa drill. I do the context drill number 3. Then add bcryptjs and make the User schema and model and export it and use it in seed.js to make the admin.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- : the User model + the first admin
+
+### Stuck on / need to revisit
+
+- Nothing
