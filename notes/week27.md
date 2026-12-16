@@ -1,4 +1,4 @@
-## Day — SaturDay (14 December)
+## Day — monDay (14 December)
 
 Time spent: 3h 10m
 Energy (1–10): 5
@@ -23,7 +23,7 @@ Energy (1–10): 5
 
 - Nothing
 
-## Day — SaturDay (14 December)
+## Day — tuesDay (15 December)
 
 Time spent: 3h 10m
 Energy (1–10): 5
@@ -43,6 +43,31 @@ Energy (1–10): 5
 ### Tomorrow's first task
 
 - : the User model + the first admin
+
+### Stuck on / need to revisit
+
+- Nothing
+
+## Day — WednesDay (16 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- I did the post api/auth/login and write the code for that. I did the sql drill and read the group by. Group by can group similar data in the column.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- protect + "who am I?"
 
 ### Stuck on / need to revisit
 
