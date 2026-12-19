@@ -97,3 +97,28 @@ Energy (1–10): 5
 ### Stuck on / need to revisit
 
 - Nothing
+
+## Day — SaturDay (19 December)
+
+Time spent: 3h 10m
+Energy (1–10): 5
+
+### What I built/learned today
+
+- Do the friday part and like break the code and see what error it give and write them in there. See the skill they post in the job. And I will do the saturday part in sunday.
+
+### What confused me
+
+- nothing.
+
+### One thing that clicked
+
+- Nothing.
+
+### Tomorrow's first task
+
+- Docker re-test + LinkedIn
+
+### Stuck on / need to revisit
+
+- Nothing
